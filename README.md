@@ -15,26 +15,25 @@ In this task, you'll explore Modern JavaScript fundamentals through four practic
 
 ## 📁 Repository Structure
 
-Each member must create their own folder inside `submissions/` using their GitHub username.
+Each member must create their own folder inside `javascript-task-02/` using their GitHub username.
 
 ```text
 javascript-task-02/
 │
 ├── README.md
 │
-└── submissions/
-    │  
-    ├── username1/
-    │   ├── exercise-01/
-    │   │
-    │   ├── exercise-02/
-    │   │
-    │   ├── exercise-03/
-    │   │
-    │   └── exercise-04/
-    │
-    └── username2/
-        └── ...
+│  
+├── username1/
+│   ├── exercise-01/
+│   │
+│   ├── exercise-02/
+│   │
+│   ├── exercise-03/
+│   │
+│   └── exercise-04/
+│
+└── username2/
+    └── ...
 ```
 
 ## 🚀 Submission Guidelines
@@ -65,7 +64,7 @@ git switch -c submission/YOUR-USERNAME
 
 **5. Create your personal folder**
 
-Inside `submissions/`, create a folder named after your GitHub username and organize your exercises according to the structure above.
+Inside `javascript-task-02/`, create a folder named after your GitHub username and organize your exercises according to the structure above.
 
 **6. Add and commit your work**
 
