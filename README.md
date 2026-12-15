@@ -5,6 +5,7 @@ Welcome to **Task 02** of the ITC Frontend Program!
 In this task, you'll explore Modern JavaScript fundamentals through four practical exercises based on an e-commerce product catalog.
 
 ## 📚 Exercises
+[exercices link ] (https://drive.google.com/file/d/1rYzc-0LNj2BW2BFAS5tlbJtfwNPwd7GM/view?usp=drive_link)
 
 | Exercise | Topic |
 |---|---|
